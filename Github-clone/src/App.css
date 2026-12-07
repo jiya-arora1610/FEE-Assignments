@@ -1,0 +1,488 @@
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background-color: #010409;
+  border-bottom: 1px solid #30363d;
+  padding: 16px 24px 0 24px;
+}
+
+.navbar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 16px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.github-logo-link {
+  color: #e6edf3;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-box-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: #8b949e;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+}
+
+.icon-box-btn:hover {
+  color: #e6edf3;
+  border-color: #8b949e;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 240px;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background-color: #0d1117;
+  color: #8b949e;
+  font-size: 13px;
+}
+
+.search-text kbd {
+  border: 1px solid #30363d;
+  border-radius: 4px;
+  padding: 0 5px;
+  font-size: 11px;
+  font-family: inherit;
+}
+
+.navbar-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #30363d;
+  object-fit: cover;
+  margin-left: 4px;
+}
+
+/* Navigation Tabs Row */
+.navbar-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #e6edf3;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.tab-btn:hover {
+  background-color: #161b22;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab-btn.active {
+  font-weight: 600;
+  border-bottom: 2px solid #f78166;
+}
+
+.tab-icon {
+  color: #8b949e;
+  display: flex;
+  align-items: center;
+}
+
+.tab-btn.active .tab-icon {
+  color: #e6edf3;
+}
+
+.tab-count {
+  background-color: #30363d;
+  color: #e6edf3;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 1px 7px;
+  border-radius: 12px;
+}
+
+/* ================= MAIN PAGE LAYOUT ================= */
+
+.main-container {
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+/* ================= LEFT PROFILE SIDEBAR ================= */
+
+.profile-sidebar {
+  width: 296px;
+  flex-shrink: 0;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 296px;
+  height: 296px;
+  margin-bottom: 16px;
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px solid #30363d;
+  object-fit: cover;
+}
+
+.status-btn {
+  position: absolute;
+  bottom: 28px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  color: #8b949e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.status-btn:hover {
+  color: #58a6ff;
+}
+
+.profile-name {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #e6edf3;
+}
+
+.profile-username {
+  font-size: 20px;
+  font-weight: 300;
+  color: #8b949e;
+  margin-bottom: 16px;
+}
+
+.edit-profile-btn {
+  width: 100%;
+  padding: 6px 16px;
+  background-color: #21262d;
+  color: #e6edf3;
+  border: 1px solid #363b42;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.edit-profile-btn:hover {
+  background-color: #30363d;
+}
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8b949e;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.profile-stats strong {
+  color: #e6edf3;
+}
+
+.profile-email {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #8b949e;
+  font-size: 14px;
+}
+
+.profile-email a {
+  color: #e6edf3;
+}
+
+.profile-email a:hover {
+  color: #58a6ff;
+  text-decoration: underline;
+}
+
+/* Edit Profile Form */
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.edit-input {
+  padding: 6px 10px;
+  background-color: #0d1117;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.save-btn {
+  padding: 6px 14px;
+  background-color: #238636;
+  color: #ffffff;
+  border: 1px solid #2ea043;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.cancel-btn {
+  padding: 6px 14px;
+  background-color: #21262d;
+  color: #e6edf3;
+  border: 1px solid #363b42;
+  border-radius: 6px;
+}
+
+/* ================= RIGHT CONTENT AREA ================= */
+
+.content-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.achievement-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  background-color: #121d2f;
+  border: 1px solid #1f6feb;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #e6edf3;
+}
+
+.achievement-banner a {
+  color: #58a6ff;
+}
+
+.achievement-banner a:hover {
+  text-decoration: underline;
+}
+
+.banner-close-btn {
+  background: transparent;
+  border: none;
+  color: #58a6ff;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 400;
+  color: #e6edf3;
+}
+
+.customize-link {
+  font-size: 12px;
+  color: #58a6ff;
+}
+
+.customize-link:hover {
+  text-decoration: underline;
+}
+
+/* 2-Column Pinned Repositories Grid */
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Single Column List (for Repositories and Stars tabs) */
+.repo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.repo-search-bar {
+  margin-bottom: 16px;
+}
+
+.repo-search-input {
+  width: 100%;
+  padding: 8px 12px;
+  background-color: #0d1117;
+  color: #e6edf3;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Repository Card */
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 106px;
+  padding: 16px;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+}
+
+.repo-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.repo-name {
+  color: #58a6ff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.repo-name:hover {
+  text-decoration: underline;
+}
+
+.repo-badge {
+  font-size: 12px;
+  font-weight: 500;
+  color: #8b949e;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 1px 8px;
+}
+
+.repo-description {
+  font-size: 12px;
+  color: #8b949e;
+  margin-bottom: 12px;
+}
+
+.repo-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  font-size: 12px;
+  color: #8b949e;
+}
+
+.language-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Empty State for Projects & Packages Tabs */
+.empty-tab-box {
+  padding: 40px 24px;
+  text-align: center;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+}
+
+.empty-tab-box h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.empty-tab-box p {
+  color: #8b949e;
+}
+
+/* ================= RESPONSIVE FOR SMALL SCREENS ================= */
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+    padding: 20px 16px;
+  }
+
+  .profile-sidebar {
+    width: 100%;
+  }
+
+  .avatar-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+
+  .repo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    display: none;
+  }
+}
